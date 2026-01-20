@@ -5,3 +5,8 @@ Welcome to the SEC-335 wiki!
 ## Module 01: Passive Recon
 * [[Passive Reconnaissance]]
 * [[Rules of Engagement]]
+
+## Module 02: Active Recon
+* [[Host Discovery]]
+* [[Port Scanning 1]]
+* [[Port Scanning 2]]
