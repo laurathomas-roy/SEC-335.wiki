@@ -42,4 +42,7 @@ Lastly, I wrote a bash script with an nmap -sn scan of 10.0.5.2-50 to output to 
 
 ### Troubleshooting/Notes
 
-* struggled a bit with IP regex. I over-complicated it and tried to make hyper-specific regex, but my professor helped me realize I could just use the generic IP regex.
+* I struggled a bit with IP regex. I over-complicated it and tried to make hyper-specific regex, but my professor helped me realize I could just use the generic IP regex.
+* I had a lot of trouble with remembering bash syntax since I took Linux/Unix programming two years ago. To refresh my memory, I took a look at my old scripts and it helped me format the ones to write for this lab!
+* I did not know which tags or fields to specifically include in my scripts. I looked up the manual pages for each command I was running and filed through them all, this helped me find my solutions!
+* I ran into a problem with my last nmap script, as I needed to grep the IP portion 
