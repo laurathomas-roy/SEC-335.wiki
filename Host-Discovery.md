@@ -14,5 +14,12 @@ Next, I needed to write a bash script/one liner to ping IPs in the range of **10
 
 <img width="383" height="186" alt="image" src="https://github.com/user-attachments/assets/1e053604-1c82-499e-bae5-748d4c00731c" />
 
+After writing a ping script/one-liner, we wrote an fping command that allows us to include a range of IP addresses (-g) and reporting the "up" hosts (-a). This method was much easier than ping!
+
+<img width="547" height="379" alt="image" src="https://github.com/user-attachments/assets/62835ab9-59c0-4415-8ec2-c2e053a35e59" />
+
+<img width="248" height="29" alt="image" src="https://github.com/user-attachments/assets/03820819-00d9-43d4-8196-3f6da83495b8" />
+
+
 
 * struggled a bit with IP regex. I over-complicated it and tried to make hyper-specific regex, but my professor helped me realize I could just use the generic IP regex.
