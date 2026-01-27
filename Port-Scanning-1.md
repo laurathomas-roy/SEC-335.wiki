@@ -1,6 +1,6 @@
 ## Assignment Overview
 
-For this assignment, we utilized 
+For this assignment, we utilized bash scripts and nmap to try out different methods of port scanning and discovery.
 
 ## Assignment Procedure
 
