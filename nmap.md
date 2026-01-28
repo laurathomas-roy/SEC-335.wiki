@@ -16,5 +16,5 @@ port scan (select): `sudo nmap x.x.x.x -p x,xx,xxx`
 
 `-sV`: service/version detection
 
-`-A-: OS detection, version detection, script scanning, and traceroute
+`-A`: OS detection, version detection, script scanning, and traceroute
 
