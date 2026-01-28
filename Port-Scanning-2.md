@@ -1,6 +1,6 @@
 ## Assignment Overview
 
-For this assignment, we 
+For this assignment, we utilized nmap for network discovery, port scanning, and information discovery!
 
 ## Assignment Procedure
 Prior to beginning, I added a network device to my Win10 VM (WAN) and I turned it on. I made sure I got an IP in the same range as my kali VM:
