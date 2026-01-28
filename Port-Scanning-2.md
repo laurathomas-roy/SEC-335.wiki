@@ -76,3 +76,6 @@ We lastly increased our output of our previous command by running OS Detection, 
 
 ### Troubleshooting/Notes
 * I did not run into any problems during this lab besides needing to add a network interface to my Win10 VM. This was an easy fix, however, as I realized it from the beginning from the 265 labs I have been working on!
+
+### Reflection
+* This lab was a really good reminder on nmap and network scanning. I enjoyed seeing how I can utilize nmap to discover information about the hosts, such as OS Detection, Version Detection, Script Scanning, and traceroute!
