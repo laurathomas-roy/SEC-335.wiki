@@ -13,3 +13,12 @@ Welcome to the SEC-335 wiki!
 * [[Host Discovery]]
 * [[Port Scanning 1]]
 * [[Port Scanning 2]]
+
+## Module 03: DNS
+* [[DNS Enumeration]]
+* [[Powershell and DNS]]
+* [[DNS uses TCP and UDP]]
+
+## Module 04: Manual Vulnerability Detection
+* [[Exploiting Cupcake]]
+* [["Hacking" Laws]]
