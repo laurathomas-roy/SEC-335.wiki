@@ -1,6 +1,6 @@
 ## Assignment Overview
 
-For this assignment, we 
+For this assignment, we learned how to use DNS enumeration as a tool for Pen Testing/Eth Hacking!
 
 ## Assignment Procedure
 ### DNS Enumeration Using Bash
@@ -48,7 +48,4 @@ I made it even better (with the help of Rune, thank you Rune)
 **this concludes my work for this lab!**
 
 ### Troubleshooting/Notes
-* 
-
-### Reflection
-* 
+* I had a lot of trouble with regex with my files, especially the last deliverable. I asked for help from Rune and Googled to figure out exactly what I needed!
