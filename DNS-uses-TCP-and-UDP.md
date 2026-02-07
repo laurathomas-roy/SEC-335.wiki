@@ -1,6 +1,6 @@
 ## Assignment Overview
 
-For this assignment, we 
+For this assignment, we explored the differences of TCP and UDP in terms of DNS!
 
 ## Assignment Procedure
 First, I ran nmap against 10.0.5.22 with both 53/tcp+udp checked:
