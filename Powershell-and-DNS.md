@@ -15,15 +15,23 @@ To start, I added the parameters, as shown in the example:
 
 <img width="276" height="49" alt="image" src="https://github.com/user-attachments/assets/4d9f11b0-fb67-455f-a3cf-7e2ecf83f01e" />
 
-Next, 
+Next, I implemented an if statement to loop through the /24 network, setting the network to $prefix.$i:
 
-<img width="444" height="190" alt="image" src="https://github.com/user-attachments/assets/f549348e-2dce-4cf7-94cb-491800383562" />
+<img width="321" height="41" alt="image" src="https://github.com/user-attachments/assets/ebd6f709-3bef-4100-ace5-0a75fced9913" />
 
+After this, I replicated my command from earlier:
+
+<img width="845" height="25" alt="image" src="https://github.com/user-attachments/assets/ac2f8519-63e5-421f-85a1-2a05509870a8" />
+
+Lastly, I made a for loop to print the up hosts found in the scan:
+
+<img width="460" height="106" alt="image" src="https://github.com/user-attachments/assets/75e8e8ca-d956-4906-a038-4562d2c01de4" />
+
+Here is my full script, as well as its output!
+
+<img width="950" height="687" alt="image" src="https://github.com/user-attachments/assets/9668269a-6d97-4d65-a2ad-4a9b295a40c6" />
 
 **this concludes my work for this lab!**
 
 ### Troubleshooting/Notes
-* 
-
-### Reflection
-* 
+* I found it hard to figure out how to start the script. However, after talking to some classmates, I was able to format my script into a way I found makes sense, and got it to work!
