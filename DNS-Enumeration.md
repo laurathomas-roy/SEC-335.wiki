@@ -32,6 +32,10 @@ Now, we used nmap to find our DNS servers. I skipped host discovery, sent result
 
 <img width="847" height="146" alt="image" src="https://github.com/user-attachments/assets/7c56724c-a906-4f79-a15b-251d2d9b60ed" />
 
+### Reverse Lookup with nmap
+
+<img width="1274" height="309" alt="image" src="https://github.com/user-attachments/assets/0ba89608-806b-41e6-bb0c-0a7e900d244b" />
+
 ### Zone Transfer
 We are doing a zone transfer! I ran the following commands:
 
