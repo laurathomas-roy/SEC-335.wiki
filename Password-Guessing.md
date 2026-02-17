@@ -67,6 +67,7 @@ Now, we are going to try brute forcing SSH logins using first.last for the staff
 
 <img width="607" height="305" alt="image" src="https://github.com/user-attachments/assets/243e3c69-da27-4f65-8afa-2526cdb6a602" />
 
+<img width="602" height="312" alt="image" src="https://github.com/user-attachments/assets/c5e5dcfb-65d9-46de-b53b-62bc261e2e77" />
 
 
 **this concludes my work for this lab!**
