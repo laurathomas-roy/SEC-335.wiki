@@ -69,6 +69,13 @@ Now, we are going to try brute forcing SSH logins using first.last for the staff
 
 <img width="602" height="312" alt="image" src="https://github.com/user-attachments/assets/c5e5dcfb-65d9-46de-b53b-62bc261e2e77" />
 
+<img width="614" height="332" alt="image" src="https://github.com/user-attachments/assets/03080460-d07f-45ee-8927-c7c1a2f3e140" />
+
+<img width="607" height="293" alt="image" src="https://github.com/user-attachments/assets/c5c75e9d-cc4c-4fb3-9c1b-d5bb1a94478a" />
+
+Lastly, I can successfully ssh using my found credentials! I'm in!!
+
+<img width="607" height="264" alt="image" src="https://github.com/user-attachments/assets/b1a495c9-ab28-4b15-a2cd-c11a8f253023" />
 
 **this concludes my work for this lab!**
 
