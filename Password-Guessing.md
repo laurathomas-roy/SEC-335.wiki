@@ -1,6 +1,6 @@
 # Assignment Overview
 
-For this assignment, we 
+For this assignment, we took a look at password guessing using tools such as hydra, cewl, dirb, and rsmangler!
 
 # Assignment Procedure
 10.0.5.21 has a listing of bios that can be used in information gathering. If successful, we can gain access to hidden resources and possibly a login or two!
@@ -80,4 +80,6 @@ Lastly, I can successfully ssh using my found credentials! I'm in!!
 **this concludes my work for this lab!**
 
 ### Troubleshooting/Notes
-* 
+* I had a lot of fun with this lab! I didn't have too much trouble, but here were some hurdles and how I got over them:
+    * I had a hard time figuring out how to take out commonly used words that would likely not be a password. I tried a lot of methods, such as grep, sed, and cut, but I ended up using the built-in minimum length setter from cewl! I also pulled only proper nouns/capitalized words using grep.
+    * Password guessing was hard, especially choosing which passwords to parse for with hydra. After scouring their personal bios (and maybe asking for some hints), I was able to efficiently crack the passwords!
