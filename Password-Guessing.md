@@ -23,7 +23,49 @@ Navigating to 10.0.5.21:80/ via web browser, I was met with a site of "SHIRE Sta
 ### Wordlists and Dictionaries
 Using this site, I can take key words and use them to create a word list for combinations of usernames and passwords. I can use the **Custom Wordlist Generator (cewl)** on kali to crawl the website and create a custom wordlist. I made a custom word list per bio on the website:
 
-<img width="604" height="251" alt="image" src="https://github.com/user-attachments/assets/71c05fc9-8bd9-4872-9707-e4c80ca53c19" />
+<img width="620" height="268" alt="image" src="https://github.com/user-attachments/assets/f5860bd0-4e1c-43ef-9146-1e4c1b601fdc" />
+
+To trim it down to only proper nouns/capitalized words, I used `cat frodo.txt | grep -oP '^[A-Z][a-z]*$' > frodo.txt`
+
+<img width="497" height="185" alt="image" src="https://github.com/user-attachments/assets/f68b184e-13d0-4d07-935d-3f934e1fc74b" />
+
+### Mangling the Wordlist
+Now, I want to make some variants of these words to make them possible passwords. I will be using `rsmangler` for this, which is a tool which takes wordlists and mangles them by adding leet-speak, numbers, years, mix case, special characters, and various other flags. I first chose 4-5 words from each of the target users and made another list. I then ran the following command to create my mangled lists:
+
+<img width="594" height="317" alt="image" src="https://github.com/user-attachments/assets/0812f660-a1a1-4298-8484-f8798c8ab338" />
+
+### Password Guessing
+Now, we are going to do some more digging prior to password guessing. First, back to services and their versions, as I placed above:
+
+<img width="617" height="219" alt="image" src="https://github.com/user-attachments/assets/64513fdc-60b0-45e5-838f-5e4ccc949812" />
+
+Running dirb, I am able to find some hidden directories!
+
+<img width="439" height="600" alt="image" src="https://github.com/user-attachments/assets/87c52c57-53bf-4556-817a-d07b2c650201" />
+
+> -r turns off recursion
+
+I am prompted with a login when I navigate to `/admin`:
+
+<img width="569" height="397" alt="image" src="https://github.com/user-attachments/assets/5dda9fb3-43f3-4233-91d1-abd1fb792e8b" />
+
+### Cracking the http password
+Our usernames will be the first names of the characters. I started with one of the group member's output lists from rsmangler to try and guess passwords on the target server via hydra. I was able to find passwords for all users and log into the site!
+
+<img width="609" height="242" alt="image" src="https://github.com/user-attachments/assets/4493be7c-52c3-4142-924f-bea0f1e04d16" />
+
+<img width="609" height="296" alt="image" src="https://github.com/user-attachments/assets/1a441c79-b69a-4858-b979-41d3ced77519" />
+
+<img width="609" height="250" alt="image" src="https://github.com/user-attachments/assets/7800b2d8-f6ae-4f1b-855f-5dd951a7f7d6" />
+
+<img width="608" height="261" alt="image" src="https://github.com/user-attachments/assets/ee56c012-8e1f-4a78-88c8-6cedd797f1f1" />
+
+<img width="375" height="196" alt="image" src="https://github.com/user-attachments/assets/250a1cdf-91e6-49e8-975a-09fe9bf105c3" />
+
+### Brute Forcing System Accounts
+Now, we are going to try brute forcing SSH logins using first.last for the staff members.
+
+<img width="607" height="305" alt="image" src="https://github.com/user-attachments/assets/243e3c69-da27-4f65-8afa-2526cdb6a602" />
 
 
 
