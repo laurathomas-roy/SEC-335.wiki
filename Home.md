@@ -22,3 +22,6 @@ Welcome to the SEC-335 wiki!
 ## Module 04: Manual Vulnerability Detection
 * [[Exploiting Cupcake]]
 * [["Hacking" Laws]]
+
+## Module 05: Password Guessing
+* [[Password Guessing]]
