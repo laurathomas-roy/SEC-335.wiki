@@ -25,3 +25,6 @@ Welcome to the SEC-335 wiki!
 
 ## Module 05: Password Guessing
 * [[Password Guessing]]
+
+## Module 06: Password Cracking
+* [[Password Cracking - Linux]]
