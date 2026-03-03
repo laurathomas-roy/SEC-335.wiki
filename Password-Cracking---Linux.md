@@ -1,6 +1,6 @@
 # Assignment Overview
 
-For this assignment, we took a look at password guessing using tools such as hydra, cewl, dirb, and rsmangler!
+For this assignment, we learned more about the structure of /etc/shadow entries, as well as used tools such as John the Ripper and Hashcat to crack passwords!
 
 # Assignment Procedure
 > we are going to derive passwords we have recovered from an exploited system! we have several tools at our disposal >:) we are continuing hacking bios.shire.local (10.0.5.21)!
@@ -61,8 +61,11 @@ Yay! Cracked!
 ### New Password File
 I want to begin to store all of my known passwords for users so far. 
 
+<img width="509" height="430" alt="image" src="https://github.com/user-attachments/assets/3ef3baf0-73c3-4918-abf3-03327f58b0fe" />
+
+Perfect!
+
 **this concludes my work for this lab!**
 
 ### Troubleshooting/Notes
-* [[Understanding /etc/shadow file format on Linux](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)
-* 
+* [Understanding /etc/shadow file format on Linux](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)
