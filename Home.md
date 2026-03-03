@@ -4,6 +4,7 @@ Welcome to the SEC-335 wiki!
 
 ## Guides
 * [[nmap]]
+* [[pw cracking]]
 
 ## Module 01: Passive Recon
 * [[Passive Reconnaissance]]
