@@ -68,4 +68,4 @@ Perfect!
 **this concludes my work for this lab!**
 
 ### Troubleshooting/Notes
-* [Understanding /etc/shadow file format on Linux](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)
+* [Understanding /etc/shadow file format on Linux](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)
