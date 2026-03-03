@@ -69,3 +69,6 @@ Perfect!
 
 ### Troubleshooting/Notes
 * [Understanding /etc/shadow file format on Linux](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)
+
+### Reflection
+This lab was really fun and I didn't find it too challenging to comprehend! I enjoyed learning more about /etc/shadow files and their inner workings. Following this lab, I believe it is of upmost importance to have strong passwords that cannot be found elsewhere. Utilizing a password manager that can hold complex passwords is vital in avoiding unauthorized access by adversaries.
