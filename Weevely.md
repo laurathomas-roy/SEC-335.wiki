@@ -1,9 +1,6 @@
 # Assignment Overview
 
-For this assignment, 
-
-# Sites Used
-* 
+For this assignment, we played around a bit more with webshells and a new tool, weevely!
 
 # Assignment Procedure
 Webshells like `simple-backdoor.php` are effective but not terribly stealthy. Basic IDS/IPS systems will be able to detect "shell-like" behavior by seeing content that looks like commands, prompts and sensitive files like /etc/passwd. Let's figure out some ways around this.
