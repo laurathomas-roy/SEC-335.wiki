@@ -43,4 +43,8 @@ I am able to get other information as well! Below shows a few commands run to re
 
 Nice! It works!
 
+For fun: I looked on the side which has my open web server and I am able to see all of the traffic! Cool!
+
+<img width="826" height="527" alt="image" src="https://github.com/user-attachments/assets/4a7ee1ce-b39a-4ee9-92cb-4a021dd5e06f" />
+
 **this concludes my work for this lab!**
