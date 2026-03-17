@@ -46,11 +46,15 @@ To continue, I had to fix python with weevely. I used the [following commands](h
 
 ...And carried on a session!
 
-<img width="771" height="271" alt="image" src="https://github.com/user-attachments/assets/183a9724-70bb-4e10-8876-8cd03011303f" />
+<img width="825" height="377" alt="image" src="https://github.com/user-attachments/assets/24738113-9f1b-4320-856e-da29e4393715" />
 
+Navigating back to Wireshark, I started a capture and displayed the encoded tcp stream from a weevely dump of /etc/passwd:
 
+<img width="1693" height="849" alt="image" src="https://github.com/user-attachments/assets/4d9b289d-a0c8-4c68-ae7f-f654636e5556" />
+
+It's encrypted!
 
 **this concludes my work for this lab!**
 
 ### Reflection
-* 
+* This assignment was fun and a cool way to explore a tool that I was not previously familiar with! It makes me wonder how websites protect against such tools...
