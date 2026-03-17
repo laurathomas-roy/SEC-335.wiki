@@ -39,7 +39,7 @@ Welcome to the SEC-335 wiki!
 
 ## Module 08: Reverse Shells
 * [[Weevely]]
-* [[Reverse Shells]
+* [[Reverse Shells]]
 
 ## Module 09: SQLi and Exploiting Gloin
 * [[SQLi Review]]
