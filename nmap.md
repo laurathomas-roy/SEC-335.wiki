@@ -18,3 +18,5 @@ port scan (select): `sudo nmap x.x.x.x -p x,xx,xxx`
 
 `-A`: OS detection, version detection, script scanning, and traceroute
 
+`--top-ports x`: filter by top x ports
+
