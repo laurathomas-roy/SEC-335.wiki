@@ -41,8 +41,17 @@ I am now connected via my listener! I can execute commands as so:
 ## Windows Powershell Reverse Shell
 I ran the following command on my windows VM via cmd.exe, changing the ATTACKERIP and ATTACKERPORT to the eth0 IP on kali and port I assigned to a nc listener.
 
+<img width="1342" height="292" alt="image" src="https://github.com/user-attachments/assets/60999f0d-40ce-4403-ba08-9e0765e4353c" />
+
+Hmmm... I believe it is being blocked by Microsoft Defender. Let's fix that!
 
 ## Microsoft Defender to the Rescue
+I turned off AV protection by navigating to Windows Security and turning off Real-time protection. Let's see if that fixed anything!
+
+<img width="713" height="265" alt="image" src="https://github.com/user-attachments/assets/059e9af6-f3bf-4e17-9da7-58a1b8e9ea5a" />
+
+
+
 
 **this concludes my work for this lab!**
 
