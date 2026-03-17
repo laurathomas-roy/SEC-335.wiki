@@ -32,3 +32,15 @@ Welcome to the SEC-335 wiki!
 
 ## Module 06: Password Cracking
 * [[Password Cracking - Linux]]
+
+## Module 07: File Upload Vulnerabilities, Webshells, and Database
+* [[Exploiting Pippin]]
+* [[Webshells]]
+
+## Module 08: Reverse Shells
+* [[Weevely]]
+* [[Reverse Shells]
+
+## Module 09: SQLi and Exploiting Gloin
+* [[SQLi Review]]
+* [[Exploiting Gloin]]
