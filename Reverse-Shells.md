@@ -1,9 +1,9 @@
 # Assignment Overview
 
-For this assignment, we 
+For this assignment, we played around with some reverse shells through bash, powershell, and python!
 
 # Sites Used
-* 
+* [python reverse shell](https://www.golinuxcloud.com/create-reverse-shell-cheat-sheet/)
 
 # Assignment Procedure
 A reverse shell occurs when we convince the target to connect to the attacker.  This vastly simplifies command and control because firewall egress rules are nearly always more permissive than ingress rules.  Even so, Windows 10 will present us with a problem.
