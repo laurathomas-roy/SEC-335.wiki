@@ -68,7 +68,7 @@ I added error handling and a debug statement for the raw sql (/Less-1/index.php)
 
 ### Union that dumps all the tables in the current database
 
-
+### Union that dumps all the usernames and passwords
 
 **this concludes my work for this lab!**
 
