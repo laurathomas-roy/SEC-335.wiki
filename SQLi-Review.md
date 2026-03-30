@@ -74,3 +74,6 @@ I added error handling and a debug statement for the raw sql (/Less-1/index.php)
 
 ### Reflection
 * https://iritt.medium.com/sql-injection-tryhackme-walkthrough-46389798abf6
+* https://www.w3schools.com/sql/sql_injection.asp
+* https://portswigger.net/web-security/sql-injection/union-attacks
+* https://www.geeksforgeeks.org/sql/mysql-group_concat-function/
