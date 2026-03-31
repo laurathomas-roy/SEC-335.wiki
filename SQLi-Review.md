@@ -85,6 +85,8 @@ For the final part of this lab, I figured out how to run sqlmap against the vuln
 - I ran sqlmap using medium difficulty and intermediate enumeration
 - I dumped the contents of the users table in the security database
 
+<img width="826" height="209" alt="image" src="https://github.com/user-attachments/assets/5fd061d9-0af4-4e92-aeb5-f11bf786bc7e" />
+
 <img width="834" height="609" alt="image" src="https://github.com/user-attachments/assets/bfe9c429-a3f5-41d0-969b-fc7fdfd884e7" />
 
 **this concludes my work for this lab!**
