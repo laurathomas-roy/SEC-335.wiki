@@ -44,3 +44,7 @@ Welcome to the SEC-335 wiki!
 ## Module 09: SQLi and Exploiting Gloin
 * [[SQLi Review]]
 * [[Exploiting Gloin]]
+
+## Module 10: Permission Errors and Exploiting Nancurinir
+* [[Linux - Permission Vulnerabilities]]
+* [[Exploiting Nancurinir]]
