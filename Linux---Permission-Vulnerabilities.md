@@ -36,7 +36,8 @@ Time to do some research. I found a way to search for suid programs across my ka
 
 <img width="380" height="589" alt="image" src="https://github.com/user-attachments/assets/0c9c4304-e9d9-4cca-a7ec-0101844960b6" />
 
-
+***
+Putting this new information to the test, I started an ssh session to rocky (10.0.17.200) and hunted down a hidden suid program.
 
 **this concludes my work for this lab!**
 
