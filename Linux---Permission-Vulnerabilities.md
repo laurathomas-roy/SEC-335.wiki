@@ -39,7 +39,25 @@ Time to do some research. I found a way to search for suid programs across my ka
 ***
 Putting this new information to the test, I started an ssh session to rocky (10.0.17.200) and hunted down a hidden suid program.
 
-**this concludes my work for this lab!**
+<img width="817" height="611" alt="image" src="https://github.com/user-attachments/assets/b7f50788-2782-4ee0-acde-35aa9ded3726" />
 
-### Resources
-* 
+***
+### rwx errors
+In the image below, the user created a file under /etc/ that is world writable. Were this file to be of any security relevance, this could be a problem. 
+
+<img width="975" height="315" alt="image" src="https://github.com/user-attachments/assets/857fccf5-8008-4bdb-ad42-03f2402f3561" />
+
+I found how to find such a file in my own system (after creating it the same way):
+
+<img width="470" height="76" alt="image" src="https://github.com/user-attachments/assets/9b53dc02-7463-4f77-abb0-c55a767400a3" />
+
+***
+I used a similar command to find a hidden world writable file on rocky:
+
+<img width="822" height="100" alt="image" src="https://github.com/user-attachments/assets/ae7b332a-af82-432b-aab6-db8ff0cdcd42" />
+
+> I filtered out /sys and /proc due to these directories giving a lot of false positives!
+
+***
+
+**this concludes my work for this lab!**
