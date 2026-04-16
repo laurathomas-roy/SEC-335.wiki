@@ -1,6 +1,6 @@
 # Assignment Overview
 
-For this assignment, we 
+For this assignment, we explored suid programs and the vulnerabilities these programs may possess if configured incorrectly.
 
 # Assignment Procedure
 ### suid programs
