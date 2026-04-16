@@ -48,3 +48,7 @@ Welcome to the SEC-335 wiki!
 ## Module 10: Permission Errors and Exploiting Nancurinir
 * [[Linux - Permission Vulnerabilities]]
 * [[Exploiting Nancurinir]]
+
+## Module 11: The Metasploit Framework and the Final Pentest
+* [[The Metasploit Framework]]
+* [[Final Pentest Report]]
