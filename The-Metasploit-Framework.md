@@ -1,6 +1,6 @@
 # Assignment Overview
 
-For this assignment, we 
+For this assignment, we revisited Nancurinir and Cupcake to utilize Metasploit to achieve a foothold and root/Admin perms.
 
 # Assignment Procedure
 > Metasploit is a sophisticated tool. It can greatly enhance the efficiency of a pen test. It can also be extended to deal with new exploits as they are discovered. Before launching an exploit, it is advisable to look at the metasploit exploit ruby module description and code. In many cases, they credit the work of someone who took the time to find the exploit by hand.
@@ -90,7 +90,34 @@ After entering a password, it created a user for firefart with root permissions 
 
 ***
 ## Revisiting Nancurinir
+Now, time to revisit Nancurinir. I started the process the same as in my personal exploitation of Nancurinir. I first pinged, scanned for open ports, services, and versions:
+
+<img width="691" height="209" alt="image" src="https://github.com/user-attachments/assets/359fcbea-0dde-4060-884a-fbde76e6aeb0" />
+
+<img width="820" height="268" alt="image" src="https://github.com/user-attachments/assets/508e462c-dc4b-4be1-bac7-b001876e9541" />
 
 ***
+I navigated to the website and took the credentials from the inspector:
+
+<img width="537" height="207" alt="image" src="https://github.com/user-attachments/assets/ce48a693-7641-43a5-9672-c045e2934cd2" />
+
+***
+Using dirb, I found a new directory and navigated to it:
+
+<img width="589" height="550" alt="image" src="https://github.com/user-attachments/assets/721fc38d-31ed-4253-8c87-0fbb59ac4224" />
+
+<img width="855" height="607" alt="image" src="https://github.com/user-attachments/assets/54d0383c-2df5-4b71-8c22-012e5135961a" />
+
+***
+I placed the credentials found and used them in as my login information. I was able to log in and see the phpMyAdmin version information:
+
+<img width="1401" height="885" alt="image" src="https://github.com/user-attachments/assets/f89ff1cb-a14a-44c4-9209-d08dc152c25b" />
+
+***
+Let's see what I can use this for within Metasploit.
+
+<img width="851" height="280" alt="image" src="https://github.com/user-attachments/assets/ab47f9c4-574d-4fd4-8eba-40729212da52" />
+
+This provides two CVEs: 2018-12613. Using metasploit-framework/modules/:
 
 **this concludes my work for this lab!**
