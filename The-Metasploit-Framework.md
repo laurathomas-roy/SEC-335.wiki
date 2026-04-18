@@ -120,4 +120,53 @@ Let's see what I can use this for within Metasploit.
 
 This provides two CVEs: 2018-12613. Using metasploit-framework/modules/:
 
+<img width="819" height="120" alt="image" src="https://github.com/user-attachments/assets/81f0bc42-0641-4ed1-a258-ba4c1ab7027d" />
+
+***
+I started metasploit in a separate terminal:
+
+<img width="815" height="784" alt="image" src="https://github.com/user-attachments/assets/cde1861b-a64b-4b44-8bb7-d860416c6fb5" />
+
+***
+I used the exploit and displayed options. I want to set RHOSTS to 10.0.5.28, LPORT to 443, USERNAME to gandalf, and PASSWORD to shallnotpass.
+
+<img width="812" height="805" alt="image" src="https://github.com/user-attachments/assets/596acf7d-0191-4a9b-b99c-f77be294f33b" />
+
+<img width="781" height="207" alt="image" src="https://github.com/user-attachments/assets/001e205a-7588-4599-b8fa-979057f3cd42" />
+
+***
+Then, I exploited!
+
+<img width="823" height="113" alt="image" src="https://github.com/user-attachments/assets/808d4694-a4aa-49fc-bddf-1f2ec70fa6c4" />
+
+```
+sessions 1
+getuid
+```
+
+<img width="329" height="116" alt="image" src="https://github.com/user-attachments/assets/215ff45e-3b39-4d0e-a056-2674ec82911e" />
+
+```
+shell
+python3 -c 'import pty; pty.spawn("/bin/bash")'
+```
+
+<img width="523" height="49" alt="image" src="https://github.com/user-attachments/assets/6db29be8-87cc-46be-befd-4acab9f3b504" />
+
+***
+<img width="590" height="261" alt="image" src="https://github.com/user-attachments/assets/89e3c8a2-3ea2-40e7-953f-12c49fe24251" />
+
+<img width="819" height="329" alt="image" src="https://github.com/user-attachments/assets/3cceb872-ae5b-4a0f-86b7-2bde4f6d222f" />
+
+Easy!
+
+***
 **this concludes my work for this lab!**
+
+### Troubleshooting
+* I didn't have any problems with this lab at all! I was able to use a lot of the same workarounds and commands from my Exploiting Nancurinir assignment when I was stuck on parts, such as accessing an interactive environment. Metasploit made the process extremely straightforward and fun!
+
+***
+### Reflection
+* When working with my hand-crafted exploits, I felt like I learned a LOT more about the process of what I was doing and why. I was able to investigate what I needed to do, rather than just guess and try a random script. However, hand-crafted exploits took a very long time to conduct, from research to investigation and implementation.
+* Metasploit was an extremely simple and straightforward tool to work with. It made the process of exploiting and leveraging very easy. However, it did not give me an opportunity to investigate and explore the same I did when I made my hand-crafted exploits. There are definitely pros and cons to both techniques, but as a student, I find it very valuable to craft my own exploits and explore at my own pace.
